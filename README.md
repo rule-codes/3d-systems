@@ -1,10 +1,12 @@
 # 3d-systems
 
+Not affiliated with or endorsed by 3D Systems.
+
 Shared root namespace for 3D Systems documents.
 
 Class: standard.
 
-Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €2,000 a year.
 
 ## Install
 
